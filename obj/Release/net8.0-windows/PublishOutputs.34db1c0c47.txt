@@ -1,0 +1,9 @@
+C:\apps\C#\MyJarvis\Release\MyJarvis.exe
+C:\apps\C#\MyJarvis\Release\MyJarvis.dll
+C:\apps\C#\MyJarvis\Release\MyJarvis.deps.json
+C:\apps\C#\MyJarvis\Release\MyJarvis.runtimeconfig.json
+C:\apps\C#\MyJarvis\Release\MyJarvis.pdb
+C:\apps\C#\MyJarvis\Release\System.Speech.dll
+C:\apps\C#\MyJarvis\Release\System.Windows.Extensions.dll
+C:\apps\C#\MyJarvis\Release\runtimes\win\lib\net8.0\System.Speech.dll
+C:\apps\C#\MyJarvis\Release\runtimes\win\lib\net8.0\System.Windows.Extensions.dll

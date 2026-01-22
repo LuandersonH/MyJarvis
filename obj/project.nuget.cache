@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oKJCYdEsDwY=",
+  "success": true,
+  "projectFilePath": "C:\\apps\\C#\\MyJarvis\\MyJarvis.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\luand\\.nuget\\packages\\system.speech\\10.0.2\\system.speech.10.0.2.nupkg.sha512",
+    "C:\\Users\\luand\\.nuget\\packages\\system.windows.extensions\\10.0.2\\system.windows.extensions.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
